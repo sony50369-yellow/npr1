@@ -63,10 +63,10 @@
     "category": "AMBU"
   },
   {
-    "id": "Warfarin",
-    "name": "Warfarin Sticker",
+    "id": "P4P",
+    "name": "P4P AMBU",
     "icon": "icon-warfarin.png",
-    "url": "https://apps-npr.github.io/Warfarin/",
+    "url": "https://gp-4-p.vercel.app",
     "category": "AMBU"
   },
   {
@@ -78,9 +78,9 @@
   },
   {
     "id": "Warfarin NO",
-    "name": "Warfarin Number",
+    "name": "Warfarin Number & Sticker",
     "icon": "icon-Warno.png",
-    "url": "https://apps-npr.github.io/warno/",
+    "url": "https://warfarinall.vercel.app",
     "category": "AMBU"
   },
   {
